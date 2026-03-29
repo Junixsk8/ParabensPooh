@@ -1,0 +1,64 @@
+/* Reset básico */
+* { scroll-behavior: smooth; box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: #fff0f5;
+    font-family: 'Georgia', serif; /* Fonte mais confortável para leitura longa */
+    color: #444;
+}
+
+.full-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+    border-bottom: 2px dashed #ffb6c1;
+}
+
+.content {
+    background: white;
+    max-width: 800px;
+    width: 100%;
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 10px 25px rgba(255, 182, 193, 0.5);
+    text-align: center;
+}
+
+.long-text {
+    text-align: justify; /* Texto alinhado para parecer livro */
+}
+
+.text-container {
+    max-height: 600px; /* Cria uma caixa de rolagem interna se quiser, ou deixe livre */
+    overflow-y: auto;
+    margin: 30px 0;
+    padding-right: 15px;
+}
+
+h1, h2, h3 { color: #ff1493; }
+
+.btn-nav {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 30px;
+    background: #ff69b4;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-nav:hover { background: #ff1493; transform: scale(1.05); }
+
+.photo-frame img {
+    width: 45%;
+    margin: 5px;
+    border-radius: 10px;
+    border: 3px solid #ffe4e1;
+}
+
+.video-container video { width: 100%; border-radius: 15px; }
